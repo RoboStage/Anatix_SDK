@@ -1,0 +1,6 @@
+# Ignore node_modules
+/node_modules/
+
+# Ignore build output
+/.github/modernize*
+/dist/
