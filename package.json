@@ -1,0 +1,21 @@
+{
+  "name": "@robostage/anatix-host-sdk",
+  "version": "0.2.0",
+  "description": "SDK do lado do host para o Anatix: ATP 1.0 e v1, saúde da conexão, store de sessão e Compare.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "ATP.md",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
